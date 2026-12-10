@@ -54,6 +54,14 @@ Documentación de la integración con agente de IA para recomendaciones de contr
 |---------|-------------|---------------|
 | [`5.AI.md`](./3.AI/5.AI.md) | 🧠 **Datos del Agente de IA** - Datos de entrada enviados al agente de IA de recomendación de contracargo | API de Entrada |
 
+### 🔐 4. Permissions (Permisos)
+
+Documentación de los permisos del portal de chargeback y del grupo de perfiles `full`:
+
+| Archivo | Descripción | Alcance |
+|---------|-------------|---------|
+| [`6.PERMISSIONS.md`](./4.Permissions/6.PERMISSIONS.es.md) | 🔑 **Permisos y Perfiles** - Todos los permisos por categoría, el perfil `full` y el permiso `merchant` del Portal del Merchant / EC | Acceso al portal |
+
 ## 📋 Tipos de Comunicación Disponibles
 
 ### 🔄 Enriquecimiento de Datos (Events ↔ Responses)
@@ -178,6 +186,6 @@ Para preguntas o sugerencias sobre esta documentación, contacte al equipo de de
 
 **📄 Documentación mantenida por el equipo Tupi Fintech**
 
-*Última actualización: Abril 2026*
+*Última actualización: Diciembre 2026*
 
 </div>
