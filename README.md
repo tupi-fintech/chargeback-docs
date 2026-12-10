@@ -54,6 +54,14 @@ Documentation of AI agent integration for chargeback recommendations:
 |------|-------------|-----------|
 | [`5.AI.md`](./3.AI/5.AI.md) | 🧠 **AI Agent Data** - Input data sent to the chargeback recommendation AI agent | Input API |
 
+### 🔐 4. Permissions
+
+Documentation of the chargeback portal permissions and the `full` profile group:
+
+| File | Description | Scope |
+|------|-------------|-------|
+| [`6.PERMISSIONS.md`](./4.Permissions/6.PERMISSIONS.md) | 🔑 **Permissions and Profiles** - Every permission by category, the `full` profile and the `merchant` permission of the Merchant Portal / EC | Portal access |
+
 ## 📋 Available Communication Types
 
 ### 🔄 Data Enrichment (Events ↔ Responses)
@@ -178,6 +186,6 @@ For questions or suggestions about this documentation, contact the development t
 
 **📄 Documentation maintained by Tupi Fintech team**
 
-*Last update: April 2026*
+*Last update: December 2026*
 
 </div>
